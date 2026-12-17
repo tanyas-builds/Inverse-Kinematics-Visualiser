@@ -136,11 +136,9 @@ a reviewer reading the code:
   combinations are. The solver's convergence check is the real source of
   truth on reachability, which is why the UI surfaces it explicitly rather
   than just drawing the arm wherever the solver landed.
+  
+## Related projects
+- [Thesis: Jerk-constrained optimal-time trajectory planning](https://github.com/tanyas-builds/Differentiable-Jerk-Constrained-Optimal-Time-Trajectory-Planning-for-Robotic-Systems)
+- [MoveIt2 jerk bridge](https://github.com/tanyas-builds/Moveit2-jerk-bridge): applies the thesis planner to MoveIt2 trajectories
+- [IK Visualiser](https://github.com/tanyas-builds/Inverse-Kinematics-Visualiser): interactive inverse kinematics demo
 
-## Related work
-
-- [Differentiable Jerk-Constrained Optimal-Time Trajectory Planning](https://github.com/tanyas-builds/Differentiable-Jerk-Constrained-Optimal-Time-Trajectory-Planning-for-Robotic-Systems) — the thesis repo this project
-  sits alongside: differentiable optimal-time trajectory planning with jerk
-  constraints, validated on physical UR3/myCobot hardware.
-- [Moveit2-jerk-bridge](https://github.com/tanyas-builds/Moveit2-jerk-bridge) — compares MoveIt2's default
-  planner timing against the same jerk-limiting idea, on a simulated Panda arm.
